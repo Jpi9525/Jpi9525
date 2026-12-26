@@ -1,6 +1,6 @@
 # Juan Pablo Salas Gonzalez
 
-Informatics Engineering student at Universidad Veracruzana and AI response evaluator. I build software in Python, Java, JavaScript, C and SQL, and I work in Spanish (native) and English (advanced).
+Informatics Engineering student at Universidad Veracruzana with experience evaluating AI-generated responses. I build software in Python, Java, JavaScript, C and SQL, and I work in Spanish (native) and English (advanced).
 
 ## Selected projects
 
@@ -13,7 +13,7 @@ Informatics Engineering student at Universidad Veracruzana and AI response evalu
 
 ## Experience
 
-- **AI Response Evaluator, Outlier (2024–2026):** completed about 160 tasks in English, rating AI-generated responses for quality, accuracy, relevance and clarity.
+- **AI Response Evaluator, Outlier (Dec 2024 – Aug 2025):** completed about 160 tasks in English, rating AI-generated responses for quality, accuracy, relevance and clarity.
 - **NASA Space Apps Challenge:** participant in 2024, 2025 and 2026; second place (local event) in 2026.
 
 ## Contact
