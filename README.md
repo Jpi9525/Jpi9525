@@ -1,16 +1,21 @@
-## Hi there 👋
+# Juan Pablo Salas Gonzalez
 
-<!--
-**Jpi9525/Jpi9525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics Engineering student at Universidad Veracruzana and AI response evaluator. I build software in Python, Java, JavaScript, C and SQL, and I work in Spanish (native) and English (advanced).
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Osu Adventure](https://github.com/Jpi9525/osu-adventure) | 3D rhythm game with a companion web app | C, raylib, Python, Streamlit, MongoDB |
+| [Impulso](https://github.com/Jpi9525/impulso) | Habit, task and mentoring app | React, Vite, Supabase |
+| [Muuusic](https://github.com/Jpi9525/muuusic) | Music review platform, built with a Scrum team | Django, MySQL, JavaScript |
+| [Wildfire Prediction in Mexico](https://github.com/Jpi9525/Incendios-Forestales) | Team study comparing Random Forest and LSTM models | Machine learning |
+
+## Experience
+
+- **AI Response Evaluator, Outlier (2024–2026):** completed about 160 tasks in English, rating AI-generated responses for quality, accuracy, relevance and clarity.
+- **NASA Space Apps Challenge:** participant in 2024, 2025 and 2026; second place (local event) in 2026.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/juan-pablo-salas-gonzalez) | juanpablosalasgonzalez4@gmail.com
