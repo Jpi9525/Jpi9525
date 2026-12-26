@@ -13,7 +13,7 @@ Informatics Engineering student at Universidad Veracruzana with experience evalu
 
 ## Experience
 
-- **AI Response Evaluator, Outlier (Dec 2024 – Aug 2025):** completed about 160 tasks in English, rating AI-generated responses for quality, accuracy, relevance and clarity.
+- **AI Response Evaluator, Outlier (Dec 2024 – Aug 2025):** completed about 160 tasks in English and Spanish, rating AI-generated responses for quality, accuracy, relevance and clarity.
 - **NASA Space Apps Challenge:** participant in 2024, 2025 and 2026; second place (local event) in 2026.
 
 ## Contact
